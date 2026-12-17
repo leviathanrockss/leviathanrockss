@@ -19,20 +19,20 @@
 
 ### ✧ ABOUT ME
 
-- He / They
+- he / they
 - 16
-- Pansexual guy
+- pansexual guy
 
 <br>
 
 ### ✧ INTERESTS
 
-- Gaming
-- Friends
-- Music
-- Animating
-- Drawing
-- Anime
+- gaming
+- friends
+- music
+- animating
+- drawing
+- anime
 
 <span style="color:#54E5DF;">━━━━━━━━━━━━━━━━━━━━</span>
 
